@@ -1,4 +1,17 @@
 **Docker is written in Go**
+- Docker is an open platform for developing, shipping, and running applications.
+- Docker enables you to separate your applications from your infrastructure so you can deliver software quickly.
+
+### **The Docker platform**
+- Run many containers simultaneously on a given host.
+- Container run directly within the host machine’s kernel.
+
+### **Docker Engine**
+- Docker Engine is a client-server application with these major components:
+1. Server which is a type of long-running program called a daemon process (the dockerd command).
+1. REST API which specifies interfaces that programs can use to talk to the daemon and instruct it what to do.
+1. Command line interface (CLI) client (the docker command).
+
 
 ### **Images**
 - To build own image, you create the _Dockerfile_.
