@@ -12,6 +12,10 @@
 1. REST API which specifies interfaces that programs can use to talk to the daemon and instruct it what to do.
 1. Command line interface (CLI) client (the docker command).
 
+ ![](https://docs.docker.com/engine/images/engine-components-flow.png)
+
+
+
 
 ### **Images**
 - To build own image, you create the _Dockerfile_.
